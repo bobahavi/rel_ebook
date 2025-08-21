@@ -1,258 +1,411 @@
 import CheckoutButton from '@/components/CheckoutButton';
-import Image from 'next/image';
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-white to-gray-50">
+    <div className="min-h-screen bg-gradient-to-br from-rose-50 via-white to-purple-50">
       {/* Hero Section */}
-      <section className="container mx-auto px-4 py-16 lg:py-24">
-        <div className="grid lg:grid-cols-2 gap-12 items-center max-w-7xl mx-auto">
-          {/* Left Column - Copy */}
-          <div className="space-y-8 animate-fade-in">
-            <div className="space-y-6">
-              <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight">
-                Build deeper connection in{' '}
-                <span className="text-primary-600">7 simple steps</span>
+      <section className="relative overflow-hidden">
+        {/* Background decoration */}
+        <div className="absolute inset-0 -z-10">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob"></div>
+          <div className="absolute top-40 right-10 w-72 h-72 bg-rose-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-2000"></div>
+          <div className="absolute -bottom-8 left-20 w-72 h-72 bg-pink-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-blob animation-delay-4000"></div>
+        </div>
+
+        <div className="container mx-auto px-4 py-20 lg:py-32">
+          <div className="max-w-5xl mx-auto">
+            <div className="text-center space-y-8">
+              {/* Badge */}
+              <div className="inline-flex items-center gap-2 px-5 py-2 bg-white/80 backdrop-blur-sm rounded-full shadow-lg border border-rose-100">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
+                </span>
+                <span className="text-sm font-medium text-gray-700">Over 300 couples already using this toolkit</span>
+              </div>
+
+              {/* Main heading */}
+              <h1 className="text-5xl lg:text-7xl font-bold text-gray-900 tracking-tight">
+                The Relationship
+                <span className="block bg-gradient-to-r from-rose-500 to-purple-600 bg-clip-text text-transparent">
+                  Reset Toolkit
+                </span>
               </h1>
-              <p className="text-xl text-gray-600 leading-relaxed">
-                Transform your relationship with proven strategies that create lasting intimacy, 
-                improve communication, and strengthen your emotional bond.
-              </p>
-            </div>
 
-            {/* CTA Button */}
-            <div className="pt-4">
-              <CheckoutButton />
-              <p className="text-sm text-gray-500 mt-3">
-                30-day money-back guarantee • Instant download
+              {/* Subtitle */}
+              <p className="text-xl lg:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                Practical scripts and simple daily habits that actually work. 
+                No fluff, just proven tools to reconnect with your partner.
               </p>
-            </div>
 
-            {/* Social Proof */}
-            <div className="flex items-center space-x-4 pt-4">
-              <div className="flex -space-x-2">
-                {[1, 2, 3, 4].map((i) => (
-                  <div
-                    key={i}
-                    className="w-10 h-10 rounded-full bg-primary-100 border-2 border-white flex items-center justify-center text-primary-600 font-medium"
-                  >
-                    {String.fromCharCode(64 + i)}
-                  </div>
-                ))}
+              {/* Features pills */}
+              <div className="flex flex-wrap justify-center gap-3 text-sm">
+                <span className="px-4 py-2 bg-white rounded-full shadow-sm border border-gray-100">
+                  📖 52 Pages of Practical Tools
+                </span>
+                <span className="px-4 py-2 bg-white rounded-full shadow-sm border border-gray-100">
+                  💬 Ready-to-Use Scripts
+                </span>
+                <span className="px-4 py-2 bg-white rounded-full shadow-sm border border-gray-100">
+                  ⏱️ 20-Min Weekly Check-ins
+                </span>
               </div>
-              <p className="text-gray-600">
-                <span className="font-semibold">2,847+</span> couples transformed
-              </p>
-            </div>
-          </div>
 
-          {/* Right Column - E-book Cover */}
-          <div className="flex justify-center lg:justify-end animate-slide-up">
-            <div className="relative">
-              <div className="w-80 h-96 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-300">
-                <div className="absolute inset-4 bg-white rounded-lg flex flex-col items-center justify-center p-6 text-center">
-                  <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mb-4">
-                    <svg className="w-8 h-8 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-                    </svg>
-                  </div>
-                  <h3 className="font-bold text-gray-900 text-lg mb-2">
-                    Relationship Reset Toolkit
-                  </h3>
-                  <p className="text-sm text-gray-600">
-                    Your complete guide to deeper connection
-                  </p>
-                </div>
-              </div>
-              {/* Floating elements */}
-              <div className="absolute -top-4 -right-4 w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center animate-bounce">
-                <span className="text-white font-bold">PDF</span>
+              {/* CTA */}
+              <div className="pt-4">
+                <CheckoutButton />
+                <p className="text-sm text-gray-500 mt-4">
+                  Instant PDF download • 30-day money-back guarantee
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Benefits Section */}
-      <section className="py-16 bg-white">
+      {/* Book Preview Section */}
+      <section className="py-20 px-4">
+        <div className="max-w-6xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="space-y-8">
+              <h2 className="text-3xl lg:text-4xl font-bold text-gray-900">
+                What makes this different?
+              </h2>
+              
+              <div className="space-y-6">
+                <div className="flex gap-4">
+                  <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-rose-100 to-rose-200 rounded-xl flex items-center justify-center">
+                    <span className="text-xl">✨</span>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900 mb-1">No theory, just practice</h3>
+                    <p className="text-gray-600">Every page has something you can use today. Real scripts, actual exercises, specific questions to ask.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-purple-100 to-purple-200 rounded-xl flex items-center justify-center">
+                    <span className="text-xl">⚡</span>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900 mb-1">Works even if you start alone</h3>
+                    <p className="text-gray-600">Many readers say their partner got curious and joined in after seeing the positive changes.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-br from-pink-100 to-pink-200 rounded-xl flex items-center justify-center">
+                    <span className="text-xl">🎯</span>
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900 mb-1">Simple enough to stick with</h3>
+                    <p className="text-gray-600">2-minute morning ritual. 20-minute weekly check-in. Small habits that create big changes.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="p-6 bg-gradient-to-r from-rose-50 to-purple-50 rounded-2xl border border-rose-100">
+                <p className="text-gray-700 italic mb-3">
+                  "It's such a simple ebook and you wouldn't think you'd get much from it, but boy, am I glad I took the steps. 
+                  The weekly check-in alone has changed everything."
+                </p>
+                <p className="text-sm font-medium text-gray-600">— Sarah, married 12 years</p>
+              </div>
+            </div>
+
+            {/* Book mockup */}
+            <div className="relative">
+              <div className="relative mx-auto w-80 lg:w-96">
+                <div className="bg-gradient-to-br from-rose-400 to-purple-500 rounded-2xl shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500 p-8">
+                  <div className="bg-white rounded-xl p-8 space-y-4">
+                    <div className="w-20 h-20 bg-gradient-to-br from-rose-100 to-purple-100 rounded-2xl flex items-center justify-center mx-auto">
+                      <span className="text-4xl">💕</span>
+                    </div>
+                    <h3 className="text-2xl font-bold text-center text-gray-900">
+                      Relationship Reset Toolkit
+                    </h3>
+                    <p className="text-center text-gray-600">
+                      Practical Scripts & Habits to Reignite Connection
+                    </p>
+                    <div className="pt-4 space-y-2 text-sm text-gray-500">
+                      <div className="flex items-center gap-2">
+                        <span className="text-rose-400">✓</span>
+                        <span>10 Chapters</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <span className="text-rose-400">✓</span>
+                        <span>52 Pages</span>
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <span className="text-rose-400">✓</span>
+                        <span>Instant Download</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                {/* Floating badge */}
+                <div className="absolute -top-4 -right-4 bg-gradient-to-r from-yellow-400 to-orange-400 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg animate-bounce">
+                  PDF Format
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* What's Inside */}
+      <section className="py-20 bg-white/50 backdrop-blur-sm">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              What you'll discover inside
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+              Here's what you'll actually get
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
-              A comprehensive toolkit designed by relationship experts to help you build 
-              the deep, lasting connection you've always wanted.
+            <p className="text-lg text-gray-600">
+              No vague advice. Just specific tools you can use tonight.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                icon: '💬',
-                title: 'Communication Mastery',
-                description: 'Learn the art of meaningful conversations that bring you closer together'
-              },
-              {
-                icon: '🎯',
-                title: 'Conflict Resolution',
-                description: 'Turn disagreements into opportunities for deeper understanding'
-              },
-              {
-                icon: '❤️',
-                title: 'Emotional Intimacy',
-                description: 'Create safe spaces for vulnerability and authentic connection'
-              },
-              {
-                icon: '🔄',
-                title: 'Daily Rituals',
-                description: 'Simple practices that strengthen your bond every single day'
-              },
-              {
-                icon: '🎁',
-                title: 'Love Languages',
-                description: 'Discover how to express and receive love in ways that matter most'
-              },
-              {
-                icon: '🌱',
-                title: 'Growth Together',
-                description: 'Tools for supporting each other\'s personal development'
-              }
-            ].map((benefit, index) => (
-              <div key={index} className="text-center p-6 rounded-lg hover:shadow-lg transition-shadow">
-                <div className="text-4xl mb-4">{benefit.icon}</div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                  {benefit.title}
-                </h3>
-                <p className="text-gray-600">
-                  {benefit.description}
-                </p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+              <div className="w-12 h-12 bg-gradient-to-br from-blue-100 to-blue-200 rounded-xl flex items-center justify-center mb-4">
+                <span className="text-xl">💬</span>
               </div>
-            ))}
+              <h3 className="font-bold text-gray-900 mb-2">Chapter 1-3</h3>
+              <p className="text-sm text-gray-600 mb-3">Communication Scripts</p>
+              <ul className="space-y-1 text-xs text-gray-500">
+                <li>• "I feel" framework</li>
+                <li>• Active listening prompts</li>
+                <li>• De-escalation phrases</li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+              <div className="w-12 h-12 bg-gradient-to-br from-green-100 to-green-200 rounded-xl flex items-center justify-center mb-4">
+                <span className="text-xl">📅</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Chapter 4-5</h3>
+              <p className="text-sm text-gray-600 mb-3">Weekly Rituals</p>
+              <ul className="space-y-1 text-xs text-gray-500">
+                <li>• 20-min check-in template</li>
+                <li>• Appreciation practice</li>
+                <li>• Connection dates</li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+              <div className="w-12 h-12 bg-gradient-to-br from-orange-100 to-orange-200 rounded-xl flex items-center justify-center mb-4">
+                <span className="text-xl">🔥</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Chapter 6-7</h3>
+              <p className="text-sm text-gray-600 mb-3">Conflict Tools</p>
+              <ul className="space-y-1 text-xs text-gray-500">
+                <li>• Pause & reset technique</li>
+                <li>• Root issue worksheet</li>
+                <li>• Repair conversations</li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow border border-gray-100">
+              <div className="w-12 h-12 bg-gradient-to-br from-purple-100 to-purple-200 rounded-xl flex items-center justify-center mb-4">
+                <span className="text-xl">🌅</span>
+              </div>
+              <h3 className="font-bold text-gray-900 mb-2">Chapter 8-10</h3>
+              <p className="text-sm text-gray-600 mb-3">Daily Habits</p>
+              <ul className="space-y-1 text-xs text-gray-500">
+                <li>• 2-min morning ritual</li>
+                <li>• Evening gratitude</li>
+                <li>• Phone-free meals</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-6xl">
+      {/* Social Proof */}
+      <section className="py-20">
+        <div className="container mx-auto px-4 max-w-5xl">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">
-            What couples are saying
+            Real feedback from real couples
           </h2>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                name: 'Sarah & Mike',
-                text: 'This toolkit saved our marriage. The communication exercises opened up conversations we never thought possible.',
-                rating: 5
-              },
-              {
-                name: 'Jennifer & David',
-                text: 'Finally, practical advice that actually works! We feel more connected than we have in years.',
-                rating: 5
-              },
-              {
-                name: 'Lisa & Tom',
-                text: 'The daily rituals have become our favorite part of the day. Simple but incredibly powerful.',
-                rating: 5
-              }
-            ].map((testimonial, index) => (
-              <div key={index} className="bg-white p-6 rounded-lg shadow-md">
-                <div className="flex mb-4">
-                  {[...Array(testimonial.rating)].map((_, i) => (
-                    <svg key={i} className="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20">
-                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                    </svg>
-                  ))}
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
+              <div className="flex gap-1 mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-yellow-400">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 mb-4">
+                "Not going to lie, some of it felt obvious at first. But having the actual scripts written out? 
+                That's what made the difference. I finally knew what to say when things got tense."
+              </p>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-gradient-to-br from-blue-100 to-blue-200 rounded-full"></div>
+                <div>
+                  <p className="font-medium text-gray-900">James</p>
+                  <p className="text-sm text-gray-500">Together 5 years</p>
                 </div>
-                <p className="text-gray-700 mb-4 italic">"{testimonial.text}"</p>
-                <p className="font-semibold text-gray-900">— {testimonial.name}</p>
               </div>
-            ))}
+            </div>
+
+            <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
+              <div className="flex gap-1 mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-yellow-400">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 mb-4">
+                "We were stuck in the same argument loops for years. Chapter 5 helped us realize we were 
+                fighting about dishes when we were really talking about respect."
+              </p>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-gradient-to-br from-pink-100 to-pink-200 rounded-full"></div>
+                <div>
+                  <p className="font-medium text-gray-900">Maria & David</p>
+                  <p className="text-sm text-gray-500">Married 7 years</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
+              <div className="flex gap-1 mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-yellow-400">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 mb-4">
+                "The morning connection ritual is literally 2 minutes. We've done it every day for 3 months now. 
+                Such a small thing but it sets the tone for the whole day."
+              </p>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-gradient-to-br from-green-100 to-green-200 rounded-full"></div>
+                <div>
+                  <p className="font-medium text-gray-900">Alex</p>
+                  <p className="text-sm text-gray-500">Together 3 years</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-white p-8 rounded-2xl shadow-lg border border-gray-100">
+              <div className="flex gap-1 mb-4">
+                {[...Array(5)].map((_, i) => (
+                  <span key={i} className="text-yellow-400">★</span>
+                ))}
+              </div>
+              <p className="text-gray-700 mb-4">
+                "My husband wasn't interested at first. But after a week of me using the communication scripts, 
+                he asked to read it too. Now we do the weekly check-in together."
+              </p>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 bg-gradient-to-br from-purple-100 to-purple-200 rounded-full"></div>
+                <div>
+                  <p className="font-medium text-gray-900">Rachel</p>
+                  <p className="text-sm text-gray-500">Married 9 years</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* FAQ Section */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4 max-w-4xl">
+      {/* FAQ */}
+      <section className="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div className="container mx-auto px-4 max-w-3xl">
           <h2 className="text-3xl font-bold text-center text-gray-900 mb-12">
-            Frequently asked questions
+            Questions? We've got answers
           </h2>
 
-          <div className="space-y-8">
-            {[
-              {
-                question: 'How quickly will I see results?',
-                answer: 'Many couples notice improvements in their communication and connection within the first week of implementing the strategies. Deeper changes typically develop over 2-4 weeks of consistent practice.'
-              },
-              {
-                question: 'What if my partner isn\'t interested in working on our relationship?',
-                answer: 'The toolkit includes strategies for creating positive change even when only one partner is initially motivated. Many techniques help you model better communication and create an environment that naturally encourages participation.'
-              },
-              {
-                question: 'Is this suitable for all types of relationships?',
-                answer: 'Yes! The principles and exercises work for couples at any stage - whether you\'re dating, engaged, newlyweds, or married for decades. The tools are adaptable to your specific situation.'
-              },
-              {
-                question: 'What format is the toolkit in?',
-                answer: 'You\'ll receive a comprehensive PDF that you can read on any device. It includes worksheets, exercises, and practical tools you can print or fill out digitally.'
-              },
-              {
-                question: 'Do you offer a money-back guarantee?',
-                answer: 'Absolutely! We offer a 30-day money-back guarantee. If you don\'t see improvements in your relationship, simply contact us for a full refund.'
-              }
-            ].map((faq, index) => (
-              <div key={index} className="border-b border-gray-200 pb-6">
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">
-                  {faq.question}
-                </h3>
-                <p className="text-gray-600 leading-relaxed">
-                  {faq.answer}
-                </p>
+          <div className="space-y-4">
+            <details className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+              <summary className="flex justify-between items-center p-6 cursor-pointer hover:bg-gray-50">
+                <h3 className="font-semibold text-gray-900">How long will it take to read?</h3>
+                <span className="text-gray-400 group-open:rotate-180 transition-transform">↓</span>
+              </summary>
+              <div className="px-6 pb-6">
+                <p className="text-gray-600">About an hour to read through. But it's designed to be used over time - the exercises and check-ins become part of your routine.</p>
               </div>
-            ))}
+            </details>
+
+            <details className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+              <summary className="flex justify-between items-center p-6 cursor-pointer hover:bg-gray-50">
+                <h3 className="font-semibold text-gray-900">What if my partner won't participate?</h3>
+                <span className="text-gray-400 group-open:rotate-180 transition-transform">↓</span>
+              </summary>
+              <div className="px-6 pb-6">
+                <p className="text-gray-600">Start using the tools yourself. Many readers report their partner got curious after seeing positive changes and asked to join in.</p>
+              </div>
+            </details>
+
+            <details className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+              <summary className="flex justify-between items-center p-6 cursor-pointer hover:bg-gray-50">
+                <h3 className="font-semibold text-gray-900">Is this based on therapy?</h3>
+                <span className="text-gray-400 group-open:rotate-180 transition-transform">↓</span>
+              </summary>
+              <div className="px-6 pb-6">
+                <p className="text-gray-600">It combines evidence-based communication techniques with practical tools that have worked for real couples. Think of it as the cliff notes - just the stuff that actually helps.</p>
+              </div>
+            </details>
+
+            <details className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+              <summary className="flex justify-between items-center p-6 cursor-pointer hover:bg-gray-50">
+                <h3 className="font-semibold text-gray-900">What's your refund policy?</h3>
+                <span className="text-gray-400 group-open:rotate-180 transition-transform">↓</span>
+              </summary>
+              <div className="px-6 pb-6">
+                <p className="text-gray-600">30-day money-back guarantee. If you try the techniques and don't see improvement, just email us for a full refund. No questions asked.</p>
+              </div>
+            </details>
+
+            <details className="group bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+              <summary className="flex justify-between items-center p-6 cursor-pointer hover:bg-gray-50">
+                <h3 className="font-semibold text-gray-900">How do I access it after purchase?</h3>
+                <span className="text-gray-400 group-open:rotate-180 transition-transform">↓</span>
+              </summary>
+              <div className="px-6 pb-6">
+                <p className="text-gray-600">You'll get an email immediately with a download link. The link expires after 15 minutes for security, so download it right away. It's a PDF that works on any device.</p>
+              </div>
+            </details>
           </div>
         </div>
       </section>
 
       {/* Final CTA */}
-      <section className="py-16 bg-primary-600 text-white">
-        <div className="container mx-auto px-4 text-center max-w-4xl">
-          <h2 className="text-3xl font-bold mb-4">
-            Ready to transform your relationship?
+      <section className="py-20 bg-gradient-to-r from-rose-500 to-purple-600">
+        <div className="container mx-auto px-4 text-center max-w-3xl">
+          <h2 className="text-3xl lg:text-4xl font-bold mb-6 text-white">
+            Ready to reconnect?
           </h2>
-          <p className="text-xl mb-8 text-primary-100">
-            Join thousands of couples who have already discovered the power of deeper connection.
+          <p className="text-xl mb-8 text-rose-100">
+            Join 300+ couples who are already using these simple tools to transform their relationships.
           </p>
           
           <div className="mb-8">
             <CheckoutButton variant="light" />
-            <p className="text-primary-100 mt-3">
-              Instant download • 30-day guarantee • Secure payment
+            <p className="text-rose-100 mt-4 text-sm">
+              One-time payment • Instant download • 30-day guarantee
             </p>
           </div>
 
-          <div className="text-center text-primary-200">
-            <p>Questions? Email us at <a href="mailto:support@relationshipreset.com" className="text-white underline">support@relationshipreset.com</a></p>
+          <div className="text-rose-100 text-sm">
+            Questions? Email <a href="mailto:support@relationshipreset.com" className="text-white underline">support@relationshipreset.com</a>
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-gray-900 text-white py-8">
+      <footer className="bg-gray-900 text-gray-400 py-8">
         <div className="container mx-auto px-4 text-center">
-          <p className="text-gray-400">
+          <p className="text-sm mb-4">
             © 2024 Relationship Reset Toolkit. All rights reserved.
           </p>
-          <div className="mt-4 space-x-6">
-            <a href="/privacy" className="text-gray-400 hover:text-white">Privacy Policy</a>
-            <a href="/terms" className="text-gray-400 hover:text-white">Terms of Service</a>
-            <a href="mailto:support@relationshipreset.com" className="text-gray-400 hover:text-white">Contact</a>
+          <div className="space-x-6 text-sm">
+            <a href="/privacy" className="hover:text-white transition-colors">Privacy</a>
+            <a href="/terms" className="hover:text-white transition-colors">Terms</a>
+            <a href="mailto:support@relationshipreset.com" className="hover:text-white transition-colors">Contact</a>
           </div>
         </div>
       </footer>
+
     </div>
   );
 }

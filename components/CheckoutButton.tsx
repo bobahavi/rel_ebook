@@ -102,13 +102,7 @@ export default function CheckoutButton({ variant = 'primary', className = '' }: 
       {/* Price display */}
       <div className="mt-3">
         <span className={`text-2xl font-bold ${variant === 'light' ? 'text-white' : 'text-gray-900'}`}>
-          $47
-        </span>
-        <span className={`text-sm ml-2 line-through ${variant === 'light' ? 'text-primary-200' : 'text-gray-500'}`}>
-          $97
-        </span>
-        <span className={`text-sm ml-2 ${variant === 'light' ? 'text-primary-100' : 'text-primary-600'}`}>
-          Limited time offer!
+          $23
         </span>
       </div>
     </>
